@@ -12,7 +12,7 @@
       "Support"
     ],
     "category": "Applications",
-    "stars": 3522,
+    "stars": 3523,
     "releases": "apps/helpdesk.json"
   },
   {
@@ -208,7 +208,7 @@
       "Healthcare"
     ],
     "category": "Extensions",
-    "stars": 564,
+    "stars": 565,
     "releases": "apps/marley_health.json"
   },
   {
@@ -559,7 +559,7 @@
     "documentation": "https://docs.frappe.io/erpnext/user/manual/en/education",
     "categories": [],
     "category": "Applications",
-    "stars": 718,
+    "stars": 719,
     "releases": "apps/education.json"
   },
   {
@@ -651,7 +651,7 @@
       "Communication"
     ],
     "category": "Integrations",
-    "stars": 855,
+    "stars": 856,
     "releases": "apps/raven.json"
   },
   {
@@ -667,7 +667,7 @@
       "Website"
     ],
     "category": "Applications",
-    "stars": 463,
+    "stars": 464,
     "releases": "apps/wiki.json"
   },
   {
@@ -700,7 +700,7 @@
       "Human Resources"
     ],
     "category": "Applications",
-    "stars": 9125,
+    "stars": 9128,
     "releases": "apps/hrms.json"
   },
   {
@@ -814,7 +814,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 4047,
+    "stars": 4053,
     "releases": "apps/crm.json"
   },
   {
@@ -847,7 +847,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 41696,
+    "stars": 41719,
     "releases": "apps/erpnext.json"
   },
   {
@@ -1180,7 +1180,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 73,
+    "stars": 74,
     "releases": "apps/utility_billing.json"
   },
   {
@@ -1402,7 +1402,7 @@
       "Productivity"
     ],
     "category": "Utilities",
-    "stars": 116,
+    "stars": 115,
     "releases": "apps/pdf_on_submit.json"
   },
   {
@@ -1521,7 +1521,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 290,
+    "stars": 291,
     "releases": "apps/india_compliance.json"
   },
   {
@@ -1789,7 +1789,7 @@
     "documentation": null,
     "categories": [],
     "category": "Applications",
-    "stars": 564,
+    "stars": 565,
     "releases": "apps/health.json"
   },
   {
