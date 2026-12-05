@@ -12,7 +12,7 @@
       "Support"
     ],
     "category": "Applications",
-    "stars": 3530,
+    "stars": 3531,
     "releases": "apps/helpdesk.json"
   },
   {
@@ -282,7 +282,7 @@
     "documentation": "https://github.com/PravinKumarJ-Finstein/reportStudio/blob/develop/README.md",
     "categories": [],
     "category": "Extensions",
-    "stars": 5,
+    "stars": 6,
     "releases": "apps/report_builder.json"
   },
   {
@@ -344,7 +344,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 498,
+    "stars": 499,
     "releases": "apps/frappe_whatsapp.json"
   },
   {
@@ -559,7 +559,7 @@
     "documentation": "https://docs.frappe.io/erpnext/user/manual/en/education",
     "categories": [],
     "category": "Applications",
-    "stars": 724,
+    "stars": 722,
     "releases": "apps/education.json"
   },
   {
@@ -651,7 +651,7 @@
       "Communication"
     ],
     "category": "Integrations",
-    "stars": 862,
+    "stars": 863,
     "releases": "apps/raven.json"
   },
   {
@@ -684,7 +684,7 @@
       "Productivity"
     ],
     "category": "Applications",
-    "stars": 532,
+    "stars": 533,
     "releases": "apps/gameplan.json"
   },
   {
@@ -700,7 +700,7 @@
       "Human Resources"
     ],
     "category": "Applications",
-    "stars": 9187,
+    "stars": 9202,
     "releases": "apps/hrms.json"
   },
   {
@@ -732,7 +732,7 @@
       "Website"
     ],
     "category": "Extensions",
-    "stars": 22,
+    "stars": 23,
     "releases": "apps/blog.json"
   },
   {
@@ -797,7 +797,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 3466,
+    "stars": 3467,
     "releases": "apps/lms.json"
   },
   {
@@ -814,7 +814,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 4076,
+    "stars": 4079,
     "releases": "apps/crm.json"
   },
   {
@@ -847,7 +847,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 41847,
+    "stars": 41897,
     "releases": "apps/erpnext.json"
   },
   {
@@ -1521,7 +1521,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 291,
+    "stars": 292,
     "releases": "apps/india_compliance.json"
   },
   {
@@ -1776,7 +1776,7 @@
       "Integrations"
     ],
     "category": "Extensions",
-    "stars": 184,
+    "stars": 185,
     "releases": "apps/payments.json"
   },
   {
@@ -1867,7 +1867,7 @@
       "E-Commerce"
     ],
     "category": "Integrations",
-    "stars": 3,
+    "stars": 4,
     "releases": "apps/bwh_shipping.json"
   },
   {
@@ -1913,7 +1913,7 @@
       "Hospitality"
     ],
     "category": "Applications",
-    "stars": 123,
+    "stars": 125,
     "releases": "apps/kamra.json"
   },
   {
