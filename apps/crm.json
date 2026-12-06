@@ -2,6 +2,62 @@
   "name": "crm",
   "releases": [
     {
+      "version": "16.7.0",
+      "branch": "version-16",
+      "commit": "8daa5cab2363f87a3de3be240b367eb75b3c61b0",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "16.6.0",
+      "branch": "version-16",
+      "commit": "537abc0d6fbc4fe55e3f94280ce4e02c1bf26178",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "16.5.1",
+      "branch": "version-16",
+      "commit": "111a788146d720f54c53ab311ff7b1d3f32844c1",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "16.5.0",
+      "branch": "version-16",
+      "commit": "5c94d58af7a769bcb05fcb5ca72899ecd76592f9",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "16.4.0",
+      "branch": "version-16",
+      "commit": "638879275238bbd60777f60a68625de75d0558fb",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "16.3.0",
+      "branch": "version-16",
+      "commit": "f3022ee3616cfc15d99579d9e89fa17d9705146a",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "16.2.0",
+      "branch": "version-16",
+      "commit": "e1df9f9b71dbe5ba8eb66b9999c2467011d57fce",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
       "version": "16.1.0",
       "branch": "version-16",
       "commit": "d6f5a4f7ad124321508d1cd76b75d759d66cec46",
@@ -44,7 +100,7 @@
     {
       "version": "2.0.0-dev",
       "branch": "develop",
-      "commit": "dc1f82a03d832f802ca2051edf12af6d0e140c40",
+      "commit": "3c45d42ed5fccd8e1d49ea73adb1f2de98065156",
       "frappe_core": ">=16.0.0-dev,<=17.0.0-dev",
       "dependencies": {},
       "channel": "nightly"

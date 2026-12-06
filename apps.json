@@ -822,7 +822,7 @@
     "title": "WhatsApp",
     "description": "Official WhatsApp integration for Frappe apps, built on Meta's WhatsApp Business Cloud API",
     "repo": "https://github.com/frappe/whatsapp",
-    "logo_url": null,
+    "logo_url": "https://raw.githubusercontent.com/frappe/whatsapp/develop/whatsapp/public/images/logo.svg",
     "website": "https://github.com/frappe/whatsapp",
     "documentation": "https://github.com/frappe/whatsapp/blob/main/README.md",
     "categories": [
@@ -1982,10 +1982,10 @@
     "name": "erpnext_rd",
     "title": "RD Compliance",
     "description": "Dominican Republic localization for ERPNext and Frappe HR: NCF and e-CF (DGII electronic invoicing), DGII tax reports, RNC registry and Dominican payroll",
-    "repo": "https://github.com/daniellora7/ERPNext-DR-Compilance",
-    "logo_url": "https://raw.githubusercontent.com/daniellora7/ERPNext-DR-Compilance/main/erpnext_rd/public/images/erpnext_rd_logo.svg",
-    "website": "https://github.com/daniellora7/ERPNext-DR-Compilance",
-    "documentation": "https://github.com/daniellora7/ERPNext-DR-Compilance/blob/main/docs/GUIA-DE-USO.md",
+    "repo": "https://github.com/daniellora7/ERPNext-DR-Compliance",
+    "logo_url": "https://raw.githubusercontent.com/daniellora7/ERPNext-DR-Compliance/main/erpnext_rd/public/images/erpnext_rd_logo.svg",
+    "website": "https://github.com/daniellora7/ERPNext-DR-Compliance",
+    "documentation": "https://github.com/daniellora7/ERPNext-DR-Compliance/blob/main/docs/GUIA-DE-USO.md",
     "categories": [
       "Compliance",
       "Localization",
@@ -2012,5 +2012,65 @@
     "category": "Extensions",
     "stars": 2,
     "releases": "apps/login_studio.json"
+  },
+  {
+    "name": "frappe_psak_id",
+    "title": "PSAK ID",
+    "description": "Indonesian PSAK 118 (IFRS 18) statement of profit or loss from the ERPNext ledger, with account mapping, review and approval",
+    "repo": "https://github.com/thinkspedia/frappe_psak_id",
+    "logo_url": "https://raw.githubusercontent.com/thinkspedia/frappe_psak_id/version-16/frappe_psak_id/public/images/psak-id-marketplace.svg",
+    "website": "https://thinkspedia.id",
+    "documentation": "https://github.com/thinkspedia/frappe_psak_id#readme",
+    "categories": ["Accounting", "Localization", "Compliance"],
+    "category": "Compliance",
+    "stars": 0,
+    "releases": "apps/frappe_psak_id.json"
+  },
+  {
+    "name": "frappe_config_pack",
+    "title": "Frappe Config Pack",
+    "description": "Safely package, review, and deploy Frappe configuration changes.",
+    "repo": "https://github.com/abdo-host/frappe_config_pack",
+    "logo_url": "https://raw.githubusercontent.com/abdo-host/frappe_config_pack/58552edbebbbb4fb0cf97b7b50a269c2a3f26c8f/frappe_config_pack/public/images/marketplace-logo.png",
+    "website": "https://github.com/abdo-host/frappe_config_pack",
+    "documentation": "https://github.com/abdo-host/frappe_config_pack#readme",
+    "categories": [
+      "Developer"
+    ],
+    "category": "Developer Tools",
+    "stars": 0,
+    "releases": "apps/frappe_config_pack.json"
+  },
+  {
+    "name": "closeout",
+    "title": "Closeout",
+    "description": "Pre-close checklist for ERPNext v16: unposted depreciation, stale exchange rates, drafts and open jobs",
+    "repo": "https://github.com/s1dharthpv/closeout",
+    "logo_url": "https://raw.githubusercontent.com/s1dharthpv/closeout/main/closeout/public/images/logo.png",
+    "website": "https://github.com/s1dharthpv/closeout",
+    "documentation": "https://github.com/s1dharthpv/closeout#readme",
+    "categories": [
+      "Accounting",
+      "Extension"
+    ],
+    "category": "Extensions",
+    "stars": 0,
+    "releases": "apps/closeout.json"
+  },
+  {
+    "name": "orboni_payments",
+    "title": "Orboni Payments",
+    "description": "Crypto payments for ERPNext Payment Requests: USDT, USDC, BTC, ETH and more, paid straight to your own wallets",
+    "repo": "https://github.com/orboni/orboni_payments",
+    "logo_url": "https://orboni.com/favicon.svg",
+    "website": "https://orboni.com",
+    "documentation": "https://orboni.com/docs/erpnext",
+    "categories": [
+      "Integrations",
+      "Payments"
+    ],
+    "category": "Integrations",
+    "stars": 0,
+    "releases": "apps/orboni_payments.json"
   }
 ]
