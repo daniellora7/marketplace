@@ -12,7 +12,7 @@
       "Support"
     ],
     "category": "Applications",
-    "stars": 3531,
+    "stars": 3533,
     "releases": "apps/helpdesk.json"
   },
   {
@@ -27,7 +27,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 26,
+    "stars": 27,
     "releases": "apps/telephony.json"
   },
   {
@@ -208,7 +208,7 @@
       "Healthcare"
     ],
     "category": "Extensions",
-    "stars": 564,
+    "stars": 565,
     "releases": "apps/marley_health.json"
   },
   {
@@ -559,7 +559,7 @@
     "documentation": "https://docs.frappe.io/erpnext/user/manual/en/education",
     "categories": [],
     "category": "Applications",
-    "stars": 723,
+    "stars": 725,
     "releases": "apps/education.json"
   },
   {
@@ -651,7 +651,7 @@
       "Communication"
     ],
     "category": "Integrations",
-    "stars": 866,
+    "stars": 867,
     "releases": "apps/raven.json"
   },
   {
@@ -700,7 +700,7 @@
       "Human Resources"
     ],
     "category": "Applications",
-    "stars": 9209,
+    "stars": 9212,
     "releases": "apps/hrms.json"
   },
   {
@@ -749,7 +749,7 @@
       "Website"
     ],
     "category": "Developer Tools",
-    "stars": 2514,
+    "stars": 2517,
     "releases": "apps/builder.json"
   },
   {
@@ -782,7 +782,7 @@
       "Extension"
     ],
     "category": "Applications",
-    "stars": 374,
+    "stars": 375,
     "releases": "apps/lending.json"
   },
   {
@@ -814,7 +814,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 4085,
+    "stars": 4091,
     "releases": "apps/crm.json"
   },
   {
@@ -847,7 +847,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 41908,
+    "stars": 41946,
     "releases": "apps/erpnext.json"
   },
   {
@@ -1050,7 +1050,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 22,
+    "stars": 23,
     "releases": "apps/biometric_integration.json"
   },
   {
@@ -1789,7 +1789,7 @@
     "documentation": null,
     "categories": [],
     "category": "Applications",
-    "stars": 564,
+    "stars": 565,
     "releases": "apps/health.json"
   },
   {
@@ -1913,7 +1913,7 @@
       "Hospitality"
     ],
     "category": "Applications",
-    "stars": 126,
+    "stars": 128,
     "releases": "apps/kamra.json"
   },
   {
@@ -2021,7 +2021,11 @@
     "logo_url": "https://raw.githubusercontent.com/thinkspedia/frappe_psak_id/version-16/frappe_psak_id/public/images/psak-id-marketplace.svg",
     "website": "https://thinkspedia.id",
     "documentation": "https://github.com/thinkspedia/frappe_psak_id#readme",
-    "categories": ["Accounting", "Localization", "Compliance"],
+    "categories": [
+      "Accounting",
+      "Localization",
+      "Compliance"
+    ],
     "category": "Compliance",
     "stars": 0,
     "releases": "apps/frappe_psak_id.json"
@@ -2038,7 +2042,7 @@
       "Developer"
     ],
     "category": "Developer Tools",
-    "stars": 0,
+    "stars": 13,
     "releases": "apps/frappe_config_pack.json"
   },
   {
