@@ -12,7 +12,7 @@
       "Support"
     ],
     "category": "Applications",
-    "stars": 3533,
+    "stars": 3534,
     "releases": "apps/helpdesk.json"
   },
   {
@@ -327,7 +327,7 @@
       "Extension"
     ],
     "category": "Extensions",
-    "stars": 2,
+    "stars": 3,
     "releases": "apps/visitormanagement.json"
   },
   {
@@ -651,7 +651,7 @@
       "Communication"
     ],
     "category": "Integrations",
-    "stars": 867,
+    "stars": 869,
     "releases": "apps/raven.json"
   },
   {
@@ -684,7 +684,7 @@
       "Productivity"
     ],
     "category": "Applications",
-    "stars": 534,
+    "stars": 535,
     "releases": "apps/gameplan.json"
   },
   {
@@ -700,7 +700,7 @@
       "Human Resources"
     ],
     "category": "Applications",
-    "stars": 9212,
+    "stars": 9219,
     "releases": "apps/hrms.json"
   },
   {
@@ -749,7 +749,7 @@
       "Website"
     ],
     "category": "Developer Tools",
-    "stars": 2517,
+    "stars": 2519,
     "releases": "apps/builder.json"
   },
   {
@@ -814,7 +814,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 4091,
+    "stars": 4098,
     "releases": "apps/crm.json"
   },
   {
@@ -847,7 +847,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 41946,
+    "stars": 41980,
     "releases": "apps/erpnext.json"
   },
   {
@@ -944,7 +944,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 99,
+    "stars": 100,
     "releases": "apps/erpnext_germany.json"
   },
   {
@@ -1196,7 +1196,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 97,
+    "stars": 98,
     "releases": "apps/ksa_compliance.json"
   },
   {
@@ -1625,7 +1625,7 @@
       "Utilities"
     ],
     "category": "Utilities",
-    "stars": 19,
+    "stars": 20,
     "releases": "apps/nl_attendance_timesheet.json"
   },
   {
@@ -1701,7 +1701,7 @@
       "Business"
     ],
     "category": "Extensions",
-    "stars": 33,
+    "stars": 34,
     "releases": "apps/propms.json"
   },
   {
