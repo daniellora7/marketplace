@@ -12,7 +12,7 @@
       "Support"
     ],
     "category": "Applications",
-    "stars": 3537,
+    "stars": 3540,
     "releases": "apps/helpdesk.json"
   },
   {
@@ -344,7 +344,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 499,
+    "stars": 500,
     "releases": "apps/frappe_whatsapp.json"
   },
   {
@@ -559,7 +559,7 @@
     "documentation": "https://docs.frappe.io/erpnext/user/manual/en/education",
     "categories": [],
     "category": "Applications",
-    "stars": 725,
+    "stars": 726,
     "releases": "apps/education.json"
   },
   {
@@ -651,7 +651,7 @@
       "Communication"
     ],
     "category": "Integrations",
-    "stars": 872,
+    "stars": 876,
     "releases": "apps/raven.json"
   },
   {
@@ -684,7 +684,7 @@
       "Productivity"
     ],
     "category": "Applications",
-    "stars": 536,
+    "stars": 538,
     "releases": "apps/gameplan.json"
   },
   {
@@ -700,7 +700,7 @@
       "Human Resources"
     ],
     "category": "Applications",
-    "stars": 9225,
+    "stars": 9228,
     "releases": "apps/hrms.json"
   },
   {
@@ -716,7 +716,7 @@
       "Featured"
     ],
     "category": "Developer Tools",
-    "stars": 1055,
+    "stars": 1057,
     "releases": "apps/insights.json"
   },
   {
@@ -749,7 +749,7 @@
       "Website"
     ],
     "category": "Developer Tools",
-    "stars": 2522,
+    "stars": 2525,
     "releases": "apps/builder.json"
   },
   {
@@ -797,7 +797,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 3472,
+    "stars": 3479,
     "releases": "apps/lms.json"
   },
   {
@@ -814,7 +814,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 4106,
+    "stars": 4111,
     "releases": "apps/crm.json"
   },
   {
@@ -847,7 +847,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 42014,
+    "stars": 42039,
     "releases": "apps/erpnext.json"
   },
   {
@@ -912,7 +912,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 109,
+    "stars": 110,
     "releases": "apps/eu_einvoice.json"
   },
   {
@@ -1776,7 +1776,7 @@
       "Integrations"
     ],
     "category": "Extensions",
-    "stars": 185,
+    "stars": 186,
     "releases": "apps/payments.json"
   },
   {
@@ -1913,7 +1913,7 @@
       "Hospitality"
     ],
     "category": "Applications",
-    "stars": 131,
+    "stars": 132,
     "releases": "apps/kamra.json"
   },
   {
@@ -2010,7 +2010,7 @@
       "Website"
     ],
     "category": "Extensions",
-    "stars": 2,
+    "stars": 3,
     "releases": "apps/login_studio.json"
   },
   {
