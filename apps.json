@@ -12,7 +12,7 @@
       "Support"
     ],
     "category": "Applications",
-    "stars": 3540,
+    "stars": 3541,
     "releases": "apps/helpdesk.json"
   },
   {
@@ -559,7 +559,7 @@
     "documentation": "https://docs.frappe.io/erpnext/user/manual/en/education",
     "categories": [],
     "category": "Applications",
-    "stars": 726,
+    "stars": 727,
     "releases": "apps/education.json"
   },
   {
@@ -620,7 +620,7 @@
       "AI"
     ],
     "category": "Extensions",
-    "stars": 342,
+    "stars": 343,
     "releases": "apps/frappe_assistant_core.json"
   },
   {
@@ -651,7 +651,7 @@
       "Communication"
     ],
     "category": "Integrations",
-    "stars": 876,
+    "stars": 879,
     "releases": "apps/raven.json"
   },
   {
@@ -700,7 +700,7 @@
       "Human Resources"
     ],
     "category": "Applications",
-    "stars": 9228,
+    "stars": 9239,
     "releases": "apps/hrms.json"
   },
   {
@@ -716,7 +716,7 @@
       "Featured"
     ],
     "category": "Developer Tools",
-    "stars": 1057,
+    "stars": 1058,
     "releases": "apps/insights.json"
   },
   {
@@ -749,7 +749,7 @@
       "Website"
     ],
     "category": "Developer Tools",
-    "stars": 2525,
+    "stars": 2526,
     "releases": "apps/builder.json"
   },
   {
@@ -797,7 +797,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 3479,
+    "stars": 3482,
     "releases": "apps/lms.json"
   },
   {
@@ -814,7 +814,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 4111,
+    "stars": 4118,
     "releases": "apps/crm.json"
   },
   {
@@ -847,7 +847,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 42039,
+    "stars": 42082,
     "releases": "apps/erpnext.json"
   },
   {
@@ -895,7 +895,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 22,
+    "stars": 23,
     "releases": "apps/erpnext_australian_localisation.json"
   },
   {
@@ -1898,7 +1898,7 @@
       "Payments"
     ],
     "category": "Integrations",
-    "stars": 5,
+    "stars": 6,
     "releases": "apps/bwh_payments.json"
   },
   {
@@ -1913,7 +1913,7 @@
       "Hospitality"
     ],
     "category": "Applications",
-    "stars": 132,
+    "stars": 135,
     "releases": "apps/kamra.json"
   },
   {
