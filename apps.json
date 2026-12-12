@@ -700,7 +700,7 @@
       "Human Resources"
     ],
     "category": "Applications",
-    "stars": 9239,
+    "stars": 9244,
     "releases": "apps/hrms.json"
   },
   {
@@ -749,7 +749,7 @@
       "Website"
     ],
     "category": "Developer Tools",
-    "stars": 2526,
+    "stars": 2527,
     "releases": "apps/builder.json"
   },
   {
@@ -797,7 +797,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 3482,
+    "stars": 3484,
     "releases": "apps/lms.json"
   },
   {
@@ -814,7 +814,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 4118,
+    "stars": 4122,
     "releases": "apps/crm.json"
   },
   {
@@ -847,7 +847,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 42082,
+    "stars": 42108,
     "releases": "apps/erpnext.json"
   },
   {
@@ -1005,7 +1005,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 65,
+    "stars": 66,
     "releases": "apps/zatca_erpgulf.json"
   },
   {
