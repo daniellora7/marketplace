@@ -12,7 +12,7 @@
       "Support"
     ],
     "category": "Applications",
-    "stars": 3541,
+    "stars": 3543,
     "releases": "apps/helpdesk.json"
   },
   {
@@ -559,7 +559,7 @@
     "documentation": "https://docs.frappe.io/erpnext/user/manual/en/education",
     "categories": [],
     "category": "Applications",
-    "stars": 727,
+    "stars": 728,
     "releases": "apps/education.json"
   },
   {
@@ -620,7 +620,7 @@
       "AI"
     ],
     "category": "Extensions",
-    "stars": 343,
+    "stars": 344,
     "releases": "apps/frappe_assistant_core.json"
   },
   {
@@ -651,7 +651,7 @@
       "Communication"
     ],
     "category": "Integrations",
-    "stars": 879,
+    "stars": 880,
     "releases": "apps/raven.json"
   },
   {
@@ -700,7 +700,7 @@
       "Human Resources"
     ],
     "category": "Applications",
-    "stars": 9244,
+    "stars": 9255,
     "releases": "apps/hrms.json"
   },
   {
@@ -716,7 +716,7 @@
       "Featured"
     ],
     "category": "Developer Tools",
-    "stars": 1058,
+    "stars": 1059,
     "releases": "apps/insights.json"
   },
   {
@@ -782,7 +782,7 @@
       "Extension"
     ],
     "category": "Applications",
-    "stars": 375,
+    "stars": 377,
     "releases": "apps/lending.json"
   },
   {
@@ -797,7 +797,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 3484,
+    "stars": 3487,
     "releases": "apps/lms.json"
   },
   {
@@ -814,7 +814,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 4122,
+    "stars": 4123,
     "releases": "apps/crm.json"
   },
   {
@@ -847,7 +847,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 42108,
+    "stars": 42128,
     "releases": "apps/erpnext.json"
   },
   {
