@@ -12,7 +12,7 @@
       "Support"
     ],
     "category": "Applications",
-    "stars": 3550,
+    "stars": 3551,
     "releases": "apps/helpdesk.json"
   },
   {
@@ -700,7 +700,7 @@
       "Human Resources"
     ],
     "category": "Applications",
-    "stars": 9275,
+    "stars": 9279,
     "releases": "apps/hrms.json"
   },
   {
@@ -716,7 +716,7 @@
       "Featured"
     ],
     "category": "Developer Tools",
-    "stars": 1060,
+    "stars": 1061,
     "releases": "apps/insights.json"
   },
   {
@@ -749,7 +749,7 @@
       "Website"
     ],
     "category": "Developer Tools",
-    "stars": 2532,
+    "stars": 2534,
     "releases": "apps/builder.json"
   },
   {
@@ -814,7 +814,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 4133,
+    "stars": 4135,
     "releases": "apps/crm.json"
   },
   {
@@ -847,7 +847,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 42191,
+    "stars": 42205,
     "releases": "apps/erpnext.json"
   },
   {
@@ -1124,7 +1124,7 @@
       "E-Commerce"
     ],
     "category": "Integrations",
-    "stars": 219,
+    "stars": 220,
     "releases": "apps/ecommerce_integrations.json"
   },
   {
@@ -1701,7 +1701,7 @@
       "Business"
     ],
     "category": "Extensions",
-    "stars": 34,
+    "stars": 35,
     "releases": "apps/propms.json"
   },
   {
@@ -1913,7 +1913,7 @@
       "Hospitality"
     ],
     "category": "Applications",
-    "stars": 138,
+    "stars": 139,
     "releases": "apps/kamra.json"
   },
   {
