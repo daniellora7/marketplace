@@ -12,7 +12,7 @@
       "Support"
     ],
     "category": "Applications",
-    "stars": 3551,
+    "stars": 3552,
     "releases": "apps/helpdesk.json"
   },
   {
@@ -559,7 +559,7 @@
     "documentation": "https://docs.frappe.io/erpnext/user/manual/en/education",
     "categories": [],
     "category": "Applications",
-    "stars": 729,
+    "stars": 732,
     "releases": "apps/education.json"
   },
   {
@@ -700,7 +700,7 @@
       "Human Resources"
     ],
     "category": "Applications",
-    "stars": 9279,
+    "stars": 9285,
     "releases": "apps/hrms.json"
   },
   {
@@ -716,7 +716,7 @@
       "Featured"
     ],
     "category": "Developer Tools",
-    "stars": 1061,
+    "stars": 1063,
     "releases": "apps/insights.json"
   },
   {
@@ -814,7 +814,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 4135,
+    "stars": 4141,
     "releases": "apps/crm.json"
   },
   {
@@ -830,7 +830,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 45,
+    "stars": 46,
     "releases": "apps/whatsapp.json"
   },
   {
@@ -847,7 +847,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 42205,
+    "stars": 42229,
     "releases": "apps/erpnext.json"
   },
   {
@@ -1521,7 +1521,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 295,
+    "stars": 296,
     "releases": "apps/india_compliance.json"
   },
   {
@@ -1851,7 +1851,7 @@
       "Business"
     ],
     "category": "Applications",
-    "stars": 93,
+    "stars": 94,
     "releases": "apps/buzz.json"
   },
   {
