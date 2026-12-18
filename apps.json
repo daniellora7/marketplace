@@ -12,7 +12,7 @@
       "Support"
     ],
     "category": "Applications",
-    "stars": 3552,
+    "stars": 3553,
     "releases": "apps/helpdesk.json"
   },
   {
@@ -53,7 +53,7 @@
     "documentation": "https://docs.axentor.app/EG%20Compliance/Introduction",
     "categories": [],
     "category": "Compliance",
-    "stars": 28,
+    "stars": 29,
     "releases": "apps/erpnext_egypt_compliance.json"
   },
   {
@@ -559,7 +559,7 @@
     "documentation": "https://docs.frappe.io/erpnext/user/manual/en/education",
     "categories": [],
     "category": "Applications",
-    "stars": 732,
+    "stars": 733,
     "releases": "apps/education.json"
   },
   {
@@ -700,7 +700,7 @@
       "Human Resources"
     ],
     "category": "Applications",
-    "stars": 9285,
+    "stars": 9291,
     "releases": "apps/hrms.json"
   },
   {
@@ -716,7 +716,7 @@
       "Featured"
     ],
     "category": "Developer Tools",
-    "stars": 1063,
+    "stars": 1065,
     "releases": "apps/insights.json"
   },
   {
@@ -749,7 +749,7 @@
       "Website"
     ],
     "category": "Developer Tools",
-    "stars": 2534,
+    "stars": 2535,
     "releases": "apps/builder.json"
   },
   {
@@ -797,7 +797,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 3490,
+    "stars": 3491,
     "releases": "apps/lms.json"
   },
   {
@@ -814,7 +814,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 4141,
+    "stars": 4147,
     "releases": "apps/crm.json"
   },
   {
@@ -847,7 +847,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 42229,
+    "stars": 42249,
     "releases": "apps/erpnext.json"
   },
   {
@@ -1913,7 +1913,7 @@
       "Hospitality"
     ],
     "category": "Applications",
-    "stars": 139,
+    "stars": 140,
     "releases": "apps/kamra.json"
   },
   {
