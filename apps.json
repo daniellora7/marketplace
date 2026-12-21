@@ -12,7 +12,7 @@
       "Support"
     ],
     "category": "Applications",
-    "stars": 3554,
+    "stars": 3559,
     "releases": "apps/helpdesk.json"
   },
   {
@@ -515,7 +515,7 @@
     "documentation": "https://appetech.io/docs/appe",
     "categories": [],
     "category": "Extensions",
-    "stars": 20,
+    "stars": 21,
     "releases": "apps/appe.json"
   },
   {
@@ -559,7 +559,7 @@
     "documentation": "https://docs.frappe.io/erpnext/user/manual/en/education",
     "categories": [],
     "category": "Applications",
-    "stars": 735,
+    "stars": 737,
     "releases": "apps/education.json"
   },
   {
@@ -651,7 +651,7 @@
       "Communication"
     ],
     "category": "Integrations",
-    "stars": 886,
+    "stars": 889,
     "releases": "apps/raven.json"
   },
   {
@@ -684,7 +684,7 @@
       "Productivity"
     ],
     "category": "Applications",
-    "stars": 537,
+    "stars": 538,
     "releases": "apps/gameplan.json"
   },
   {
@@ -700,7 +700,7 @@
       "Human Resources"
     ],
     "category": "Applications",
-    "stars": 9307,
+    "stars": 9314,
     "releases": "apps/hrms.json"
   },
   {
@@ -716,7 +716,7 @@
       "Featured"
     ],
     "category": "Developer Tools",
-    "stars": 1065,
+    "stars": 1066,
     "releases": "apps/insights.json"
   },
   {
@@ -749,7 +749,7 @@
       "Website"
     ],
     "category": "Developer Tools",
-    "stars": 2536,
+    "stars": 2538,
     "releases": "apps/builder.json"
   },
   {
@@ -797,7 +797,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 3492,
+    "stars": 3493,
     "releases": "apps/lms.json"
   },
   {
@@ -814,7 +814,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 4161,
+    "stars": 4166,
     "releases": "apps/crm.json"
   },
   {
@@ -847,7 +847,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 42298,
+    "stars": 42329,
     "releases": "apps/erpnext.json"
   },
   {
@@ -1521,7 +1521,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 296,
+    "stars": 297,
     "releases": "apps/india_compliance.json"
   },
   {
@@ -1959,7 +1959,7 @@
       "Utilities"
     ],
     "category": "Utilities",
-    "stars": 17,
+    "stars": 18,
     "releases": "apps/pdf_forms.json"
   },
   {
