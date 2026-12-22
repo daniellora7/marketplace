@@ -208,7 +208,7 @@
       "Healthcare"
     ],
     "category": "Extensions",
-    "stars": 568,
+    "stars": 569,
     "releases": "apps/marley_health.json"
   },
   {
@@ -515,7 +515,7 @@
     "documentation": "https://appetech.io/docs/appe",
     "categories": [],
     "category": "Extensions",
-    "stars": 21,
+    "stars": 22,
     "releases": "apps/appe.json"
   },
   {
@@ -559,7 +559,7 @@
     "documentation": "https://docs.frappe.io/erpnext/user/manual/en/education",
     "categories": [],
     "category": "Applications",
-    "stars": 737,
+    "stars": 739,
     "releases": "apps/education.json"
   },
   {
@@ -651,7 +651,7 @@
       "Communication"
     ],
     "category": "Integrations",
-    "stars": 889,
+    "stars": 891,
     "releases": "apps/raven.json"
   },
   {
@@ -700,7 +700,7 @@
       "Human Resources"
     ],
     "category": "Applications",
-    "stars": 9314,
+    "stars": 9319,
     "releases": "apps/hrms.json"
   },
   {
@@ -732,7 +732,7 @@
       "Website"
     ],
     "category": "Extensions",
-    "stars": 23,
+    "stars": 24,
     "releases": "apps/blog.json"
   },
   {
@@ -749,7 +749,7 @@
       "Website"
     ],
     "category": "Developer Tools",
-    "stars": 2538,
+    "stars": 2540,
     "releases": "apps/builder.json"
   },
   {
@@ -782,7 +782,7 @@
       "Extension"
     ],
     "category": "Applications",
-    "stars": 378,
+    "stars": 379,
     "releases": "apps/lending.json"
   },
   {
@@ -797,7 +797,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 3493,
+    "stars": 3494,
     "releases": "apps/lms.json"
   },
   {
@@ -814,7 +814,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 4166,
+    "stars": 4169,
     "releases": "apps/crm.json"
   },
   {
@@ -847,7 +847,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 42329,
+    "stars": 42359,
     "releases": "apps/erpnext.json"
   },
   {
@@ -1789,7 +1789,7 @@
     "documentation": null,
     "categories": [],
     "category": "Applications",
-    "stars": 568,
+    "stars": 569,
     "releases": "apps/health.json"
   },
   {
@@ -1913,7 +1913,7 @@
       "Hospitality"
     ],
     "category": "Applications",
-    "stars": 143,
+    "stars": 144,
     "releases": "apps/kamra.json"
   },
   {
