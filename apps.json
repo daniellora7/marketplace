@@ -12,7 +12,7 @@
       "Support"
     ],
     "category": "Applications",
-    "stars": 3559,
+    "stars": 3562,
     "releases": "apps/helpdesk.json"
   },
   {
@@ -559,7 +559,7 @@
     "documentation": "https://docs.frappe.io/erpnext/user/manual/en/education",
     "categories": [],
     "category": "Applications",
-    "stars": 739,
+    "stars": 740,
     "releases": "apps/education.json"
   },
   {
@@ -651,7 +651,7 @@
       "Communication"
     ],
     "category": "Integrations",
-    "stars": 891,
+    "stars": 892,
     "releases": "apps/raven.json"
   },
   {
@@ -667,7 +667,7 @@
       "Website"
     ],
     "category": "Applications",
-    "stars": 473,
+    "stars": 474,
     "releases": "apps/wiki.json"
   },
   {
@@ -700,7 +700,7 @@
       "Human Resources"
     ],
     "category": "Applications",
-    "stars": 9319,
+    "stars": 9326,
     "releases": "apps/hrms.json"
   },
   {
@@ -716,7 +716,7 @@
       "Featured"
     ],
     "category": "Developer Tools",
-    "stars": 1066,
+    "stars": 1067,
     "releases": "apps/insights.json"
   },
   {
@@ -749,7 +749,7 @@
       "Website"
     ],
     "category": "Developer Tools",
-    "stars": 2540,
+    "stars": 2542,
     "releases": "apps/builder.json"
   },
   {
@@ -797,7 +797,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 3494,
+    "stars": 3497,
     "releases": "apps/lms.json"
   },
   {
@@ -814,7 +814,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 4169,
+    "stars": 4172,
     "releases": "apps/crm.json"
   },
   {
@@ -847,7 +847,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 42359,
+    "stars": 42389,
     "releases": "apps/erpnext.json"
   },
   {
@@ -944,7 +944,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 100,
+    "stars": 101,
     "releases": "apps/erpnext_germany.json"
   },
   {
@@ -1124,7 +1124,7 @@
       "E-Commerce"
     ],
     "category": "Integrations",
-    "stars": 220,
+    "stars": 221,
     "releases": "apps/ecommerce_integrations.json"
   },
   {
@@ -1521,7 +1521,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 297,
+    "stars": 298,
     "releases": "apps/india_compliance.json"
   },
   {
@@ -1776,7 +1776,7 @@
       "Integrations"
     ],
     "category": "Extensions",
-    "stars": 186,
+    "stars": 187,
     "releases": "apps/payments.json"
   },
   {
@@ -1835,7 +1835,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 12,
+    "stars": 13,
     "releases": "apps/frappe_microsoft365.json"
   },
   {
