@@ -12,7 +12,7 @@
       "Support"
     ],
     "category": "Applications",
-    "stars": 3562,
+    "stars": 3565,
     "releases": "apps/helpdesk.json"
   },
   {
@@ -131,7 +131,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 17,
+    "stars": 18,
     "releases": "apps/uae_erpgulf.json"
   },
   {
@@ -177,7 +177,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 36,
+    "stars": 35,
     "releases": "apps/projectit.json"
   },
   {
@@ -700,7 +700,7 @@
       "Human Resources"
     ],
     "category": "Applications",
-    "stars": 9326,
+    "stars": 9332,
     "releases": "apps/hrms.json"
   },
   {
@@ -716,7 +716,7 @@
       "Featured"
     ],
     "category": "Developer Tools",
-    "stars": 1067,
+    "stars": 1068,
     "releases": "apps/insights.json"
   },
   {
@@ -749,7 +749,7 @@
       "Website"
     ],
     "category": "Developer Tools",
-    "stars": 2542,
+    "stars": 2544,
     "releases": "apps/builder.json"
   },
   {
@@ -797,7 +797,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 3497,
+    "stars": 3504,
     "releases": "apps/lms.json"
   },
   {
@@ -814,7 +814,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 4172,
+    "stars": 4177,
     "releases": "apps/crm.json"
   },
   {
@@ -847,7 +847,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 42389,
+    "stars": 42428,
     "releases": "apps/erpnext.json"
   },
   {
@@ -1196,7 +1196,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 100,
+    "stars": 101,
     "releases": "apps/ksa_compliance.json"
   },
   {
@@ -1418,7 +1418,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 9,
+    "stars": 10,
     "releases": "apps/edocument.json"
   },
   {
@@ -1521,7 +1521,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 298,
+    "stars": 301,
     "releases": "apps/india_compliance.json"
   },
   {
@@ -1835,7 +1835,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 13,
+    "stars": 12,
     "releases": "apps/frappe_microsoft365.json"
   },
   {
@@ -1913,7 +1913,7 @@
       "Hospitality"
     ],
     "category": "Applications",
-    "stars": 144,
+    "stars": 145,
     "releases": "apps/kamra.json"
   },
   {
