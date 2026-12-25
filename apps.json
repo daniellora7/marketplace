@@ -12,7 +12,7 @@
       "Support"
     ],
     "category": "Applications",
-    "stars": 3565,
+    "stars": 3563,
     "releases": "apps/helpdesk.json"
   },
   {
@@ -530,7 +530,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 118,
+    "stars": 119,
     "releases": "apps/banking.json"
   },
   {
@@ -651,7 +651,7 @@
       "Communication"
     ],
     "category": "Integrations",
-    "stars": 892,
+    "stars": 893,
     "releases": "apps/raven.json"
   },
   {
@@ -700,7 +700,7 @@
       "Human Resources"
     ],
     "category": "Applications",
-    "stars": 9332,
+    "stars": 9334,
     "releases": "apps/hrms.json"
   },
   {
@@ -716,7 +716,7 @@
       "Featured"
     ],
     "category": "Developer Tools",
-    "stars": 1068,
+    "stars": 1069,
     "releases": "apps/insights.json"
   },
   {
@@ -749,7 +749,7 @@
       "Website"
     ],
     "category": "Developer Tools",
-    "stars": 2544,
+    "stars": 2546,
     "releases": "apps/builder.json"
   },
   {
@@ -797,7 +797,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 3504,
+    "stars": 3518,
     "releases": "apps/lms.json"
   },
   {
@@ -814,7 +814,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 4177,
+    "stars": 4181,
     "releases": "apps/crm.json"
   },
   {
@@ -847,7 +847,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 42428,
+    "stars": 42469,
     "releases": "apps/erpnext.json"
   },
   {
@@ -863,7 +863,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 54,
+    "stars": 55,
     "releases": "apps/erpnext_indonesia_localization.json"
   },
   {
@@ -1521,7 +1521,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 301,
+    "stars": 304,
     "releases": "apps/india_compliance.json"
   },
   {
@@ -1929,7 +1929,7 @@
       "Non-Profit"
     ],
     "category": "Applications",
-    "stars": 36,
+    "stars": 37,
     "releases": "apps/churchit.json"
   },
   {
