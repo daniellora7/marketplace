@@ -12,7 +12,7 @@
       "Support"
     ],
     "category": "Applications",
-    "stars": 3563,
+    "stars": 3564,
     "releases": "apps/helpdesk.json"
   },
   {
@@ -620,7 +620,7 @@
       "AI"
     ],
     "category": "Extensions",
-    "stars": 345,
+    "stars": 344,
     "releases": "apps/frappe_assistant_core.json"
   },
   {
@@ -700,7 +700,7 @@
       "Human Resources"
     ],
     "category": "Applications",
-    "stars": 9334,
+    "stars": 9335,
     "releases": "apps/hrms.json"
   },
   {
@@ -716,7 +716,7 @@
       "Featured"
     ],
     "category": "Developer Tools",
-    "stars": 1069,
+    "stars": 1070,
     "releases": "apps/insights.json"
   },
   {
@@ -749,7 +749,7 @@
       "Website"
     ],
     "category": "Developer Tools",
-    "stars": 2546,
+    "stars": 2547,
     "releases": "apps/builder.json"
   },
   {
@@ -797,7 +797,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 3518,
+    "stars": 3540,
     "releases": "apps/lms.json"
   },
   {
@@ -814,7 +814,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 4181,
+    "stars": 4185,
     "releases": "apps/crm.json"
   },
   {
@@ -847,7 +847,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 42469,
+    "stars": 42499,
     "releases": "apps/erpnext.json"
   },
   {
@@ -1066,7 +1066,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 30,
+    "stars": 31,
     "releases": "apps/offsite_backups.json"
   },
   {
@@ -1300,7 +1300,7 @@
     "documentation": "https://github.com/resilient-tech/razorpayx-integration/tree/version-15/docs",
     "categories": [],
     "category": "Integrations",
-    "stars": 26,
+    "stars": 27,
     "releases": "apps/razorpayx_integration.json"
   },
   {
@@ -1521,7 +1521,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 304,
+    "stars": 307,
     "releases": "apps/india_compliance.json"
   },
   {
@@ -1563,7 +1563,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 8,
+    "stars": 9,
     "releases": "apps/erpnext_ec.json"
   },
   {
@@ -1913,7 +1913,7 @@
       "Hospitality"
     ],
     "category": "Applications",
-    "stars": 145,
+    "stars": 168,
     "releases": "apps/kamra.json"
   },
   {
