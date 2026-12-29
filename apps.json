@@ -12,7 +12,7 @@
       "Support"
     ],
     "category": "Applications",
-    "stars": 3566,
+    "stars": 3568,
     "releases": "apps/helpdesk.json"
   },
   {
@@ -377,7 +377,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 2,
+    "stars": 3,
     "releases": "apps/vat_compliance.json"
   },
   {
@@ -559,7 +559,7 @@
     "documentation": "https://docs.frappe.io/erpnext/user/manual/en/education",
     "categories": [],
     "category": "Applications",
-    "stars": 742,
+    "stars": 744,
     "releases": "apps/education.json"
   },
   {
@@ -651,7 +651,7 @@
       "Communication"
     ],
     "category": "Integrations",
-    "stars": 893,
+    "stars": 894,
     "releases": "apps/raven.json"
   },
   {
@@ -700,7 +700,7 @@
       "Human Resources"
     ],
     "category": "Applications",
-    "stars": 9350,
+    "stars": 9355,
     "releases": "apps/hrms.json"
   },
   {
@@ -716,7 +716,7 @@
       "Featured"
     ],
     "category": "Developer Tools",
-    "stars": 1070,
+    "stars": 1072,
     "releases": "apps/insights.json"
   },
   {
@@ -749,7 +749,7 @@
       "Website"
     ],
     "category": "Developer Tools",
-    "stars": 2551,
+    "stars": 2550,
     "releases": "apps/builder.json"
   },
   {
@@ -797,7 +797,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 3582,
+    "stars": 3589,
     "releases": "apps/lms.json"
   },
   {
@@ -814,7 +814,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 4189,
+    "stars": 4192,
     "releases": "apps/crm.json"
   },
   {
@@ -830,7 +830,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 47,
+    "stars": 48,
     "releases": "apps/whatsapp.json"
   },
   {
@@ -847,7 +847,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 42567,
+    "stars": 42603,
     "releases": "apps/erpnext.json"
   },
   {
@@ -944,7 +944,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 101,
+    "stars": 102,
     "releases": "apps/erpnext_germany.json"
   },
   {
@@ -1521,7 +1521,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 318,
+    "stars": 320,
     "releases": "apps/india_compliance.json"
   },
   {
@@ -1701,7 +1701,7 @@
       "Business"
     ],
     "category": "Extensions",
-    "stars": 35,
+    "stars": 36,
     "releases": "apps/propms.json"
   },
   {
@@ -1776,7 +1776,7 @@
       "Integrations"
     ],
     "category": "Extensions",
-    "stars": 188,
+    "stars": 189,
     "releases": "apps/payments.json"
   },
   {
@@ -1929,7 +1929,7 @@
       "Non-Profit"
     ],
     "category": "Applications",
-    "stars": 37,
+    "stars": 36,
     "releases": "apps/churchit.json"
   },
   {
