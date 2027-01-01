@@ -651,7 +651,7 @@
       "Communication"
     ],
     "category": "Integrations",
-    "stars": 899,
+    "stars": 901,
     "releases": "apps/raven.json"
   },
   {
@@ -700,7 +700,7 @@
       "Human Resources"
     ],
     "category": "Applications",
-    "stars": 9378,
+    "stars": 9384,
     "releases": "apps/hrms.json"
   },
   {
@@ -716,7 +716,7 @@
       "Featured"
     ],
     "category": "Developer Tools",
-    "stars": 1072,
+    "stars": 1073,
     "releases": "apps/insights.json"
   },
   {
@@ -749,7 +749,7 @@
       "Website"
     ],
     "category": "Developer Tools",
-    "stars": 2555,
+    "stars": 2556,
     "releases": "apps/builder.json"
   },
   {
@@ -814,7 +814,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 4203,
+    "stars": 4206,
     "releases": "apps/crm.json"
   },
   {
@@ -847,7 +847,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 42683,
+    "stars": 42703,
     "releases": "apps/erpnext.json"
   },
   {
@@ -944,7 +944,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 102,
+    "stars": 103,
     "releases": "apps/erpnext_germany.json"
   },
   {
@@ -1913,7 +1913,7 @@
       "Hospitality"
     ],
     "category": "Applications",
-    "stars": 192,
+    "stars": 193,
     "releases": "apps/kamra.json"
   },
   {
